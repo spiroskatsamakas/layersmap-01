@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_6b7943ea63fe934be91efaa8ea05f885 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_6b7943ea63fe934be91efaa8ea05f885" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_6b7943ea63fe934be91efaa8ea05f885 = L.map(
+                "map_6b7943ea63fe934be91efaa8ea05f885",
+                {
+                    center: [39.63, 22.41],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_908fdb8bdbc42e79d0b4d5b461a6ead6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_908fdb8bdbc42e79d0b4d5b461a6ead6.addTo(map_6b7943ea63fe934be91efaa8ea05f885);
+        
+    
+            var feature_group_35a1ae53959381c4ee19780f5e169968 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_3db0e3fb01ebd40fb54dde19b2945923 = L.circleMarker(
+                [39.63342, 22.4024],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35a1ae53959381c4ee19780f5e169968);
+        
+    
+        var popup_916b9a01af151f52c5cc22af59f107fc = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_50182b72db3501e13766ee132aa853d7 = $(`<div id="html_50182b72db3501e13766ee132aa853d7" style="width: 100.0%; height: 100.0%;"><b>1ου Διαμερίσματος Λαρίσης</b><br>ΛΑΪΚΗ ΣΥΣΠΕΙΡΩΣΗ: 1906<br>ΣΥΜΜΑΧΙΑ: 3795<br>ΕΝΩΜΕΝΟΙ ΘΕΣΣΑΛΟΙ: 1123<br>ΑΡΙΣΤΕΡΗ ΠΑΡΕΜΒΑΣΗ: 261<br>ΠΡΩΤΟΒΟΥΛΙΑ: 4197</div>`)[0];
+                popup_916b9a01af151f52c5cc22af59f107fc.setContent(html_50182b72db3501e13766ee132aa853d7);
+            
+        
+
+        circle_marker_3db0e3fb01ebd40fb54dde19b2945923.bindPopup(popup_916b9a01af151f52c5cc22af59f107fc)
+        ;
+
+        
+    
+    
+            var circle_marker_bf1386aeb346eba13b7d73ac456bbcc7 = L.circleMarker(
+                [39.4166778, 22.4308528],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(feature_group_35a1ae53959381c4ee19780f5e169968);
+        
+    
+        var popup_8851d745dd41ccf984522b1a32809e2b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fa323b138427809df218a8f35a410572 = $(`<div id="html_fa323b138427809df218a8f35a410572" style="width: 100.0%; height: 100.0%;"><b>Χαράς</b><br>ΛΑΪΚΗ ΣΥΣΠΕΙΡΩΣΗ: 25<br>ΣΥΜΜΑΧΙΑ: 98<br>ΕΝΩΜΕΝΟΙ ΘΕΣΣΑΛΟΙ: 17<br>ΑΡΙΣΤΕΡΗ ΠΑΡΕΜΒΑΣΗ: 8<br>ΠΡΩΤΟΒΟΥΛΙΑ: 95</div>`)[0];
+                popup_8851d745dd41ccf984522b1a32809e2b.setContent(html_fa323b138427809df218a8f35a410572);
+            
+        
+
+        circle_marker_bf1386aeb346eba13b7d73ac456bbcc7.bindPopup(popup_8851d745dd41ccf984522b1a32809e2b)
+        ;
+
+        
+    
+    
+            feature_group_35a1ae53959381c4ee19780f5e169968.addTo(map_6b7943ea63fe934be91efaa8ea05f885);
+        
+    
+            var feature_group_dc78cd565617de21881a69bfe0dc8224 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_e4bb742a66661e2cf80c8710372f20b4 = L.circleMarker(
+                [39.63342, 22.4024],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc78cd565617de21881a69bfe0dc8224);
+        
+    
+        var popup_14253bb7a090fd9d597fb3d6e1f2f8ed = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_de9ac3409cb442c25e5b850ab62fb6ad = $(`<div id="html_de9ac3409cb442c25e5b850ab62fb6ad" style="width: 100.0%; height: 100.0%;"><b>1ου Διαμερίσματος Λαρίσης</b><br>ΣΥΜΜΑΧΙΑ: 2997<br>ΠΡΩΤΟΒΟΥΛΙΑ: 5641</div>`)[0];
+                popup_14253bb7a090fd9d597fb3d6e1f2f8ed.setContent(html_de9ac3409cb442c25e5b850ab62fb6ad);
+            
+        
+
+        circle_marker_e4bb742a66661e2cf80c8710372f20b4.bindPopup(popup_14253bb7a090fd9d597fb3d6e1f2f8ed)
+        ;
+
+        
+    
+    
+            var circle_marker_b6fe9bb06ec3b3b016a3888542b0f6e2 = L.circleMarker(
+                [39.4166778, 22.4308528],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(feature_group_dc78cd565617de21881a69bfe0dc8224);
+        
+    
+        var popup_511763de6e3226dc915fb5900cfdc401 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_294c36992f00a3005671834bbf683cc5 = $(`<div id="html_294c36992f00a3005671834bbf683cc5" style="width: 100.0%; height: 100.0%;"><b>Χαράς</b><br>ΣΥΜΜΑΧΙΑ: 71<br>ΠΡΩΤΟΒΟΥΛΙΑ: 93</div>`)[0];
+                popup_511763de6e3226dc915fb5900cfdc401.setContent(html_294c36992f00a3005671834bbf683cc5);
+            
+        
+
+        circle_marker_b6fe9bb06ec3b3b016a3888542b0f6e2.bindPopup(popup_511763de6e3226dc915fb5900cfdc401)
+        ;
+
+        
+    
+    
+            feature_group_dc78cd565617de21881a69bfe0dc8224.addTo(map_6b7943ea63fe934be91efaa8ea05f885);
+        
+    
+            var layer_control_75087daa1fa92b6c916f1cc9c17089ab_layers = {
+                base_layers : {
+                    "openstreetmap" : tile_layer_908fdb8bdbc42e79d0b4d5b461a6ead6,
+                },
+                overlays :  {
+                    "1st Week" : feature_group_35a1ae53959381c4ee19780f5e169968,
+                    "2nd Week" : feature_group_dc78cd565617de21881a69bfe0dc8224,
+                },
+            };
+            let layer_control_75087daa1fa92b6c916f1cc9c17089ab = L.control.layers(
+                layer_control_75087daa1fa92b6c916f1cc9c17089ab_layers.base_layers,
+                layer_control_75087daa1fa92b6c916f1cc9c17089ab_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_6b7943ea63fe934be91efaa8ea05f885);
+
+        
+</script>
+</html>
